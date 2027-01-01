@@ -81,3 +81,6 @@ it does not start, stop, inspect, or connect to real services or infrastructure.
 The initial version has no authentication, remote database support, deletion,
 or concurrent lifecycle orchestration. Keep the API bound to loopback for local
 use.
+## Licence
+
+No Licence 
